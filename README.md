@@ -1,8 +1,17 @@
 # Python from Zero to Real Projects
 
-A free, step-by-step Python course for complete beginners. It starts with installing Python and ends with rebuilding a real website as a professional **Django REST API**.
+A free, step-by-step Python course for complete beginners. It starts with installing Python and builds up to professional backend development, DevOps, automation, data science, machine learning, and AI. Along the way, you rebuild a real website as a **Django REST API**.
 
 Every lesson has theory, examples, real-world uses, exercises, and solutions. You can read it here, download the PDFs, or follow the posts on LinkedIn.
+
+## What you will learn
+
+- **Python, from basics to advanced:** data structures, functions, object-oriented programming, generators, decorators, async, and testing
+- **Professional backend development:** SQL and PostgreSQL, Django, and Django REST Framework
+- **Advanced backend topics:** caching, background jobs, security, and API design
+- **DevOps:** Git workflows, Docker, CI/CD, and deployment
+- **Automation:** scripts and tools that save time
+- **Data science, machine learning, and AI**
 
 ## Who this is for
 
@@ -20,53 +29,61 @@ Every lesson has theory, examples, real-world uses, exercises, and solutions. Yo
 
 ## Roadmap
 
-| Step | Modules | Topics | Status |
-|---|---|---|---|
-| 1. Foundation | 1 to 3 | Python basics, data structures, functions and modules | In progress |
-| 2. Real programs | 4 to 5 | Files, errors, standard library, object-oriented programming | Planned |
-| 3. Pro skills | 6 to 7 | Generators, decorators, async, Git, testing | Planned |
-| 4. Backend | 8 to 9 | SQL, Django, Django REST Framework | Planned |
-| 5. Capstone | 10 | Rebuild bytecodeautomation.com as a Django REST API | Planned |
-| 6. Specialise | 11 to 13 | Automation, data science, AI and machine learning | Planned |
+| Step | Topics | Status |
+|---|---|---|
+| 0. Setup | Setup and programming basics: what programming is, what Python is, install, terminal, editor, first program, comments, indentation, modules and pip | Complete |
+| 1. Foundation | Python basics, data structures, functions and modules | In progress |
+| 2. Real programs | Files, errors, standard library, object-oriented programming | Planned |
+| 3. Pro skills | Generators, decorators, async, type hints, Git, testing | Planned |
+| 4. Backend | SQL and PostgreSQL, Django, Django REST Framework | Planned |
+| 5. Capstone | Rebuild bytecodeautomation.com as a Django REST API | Planned |
+| 6. Advanced backend and DevOps | Caching, background jobs, security, Docker, CI/CD, cloud deployment | Planned |
+| 7. Automation, data, and AI | Automation, data science, machine learning, AI applications | Planned |
 
-### Module 1: Python Fundamentals
+The roadmap grows as the course is published. Later steps may be reordered or split into more modules.
+
+## Module 0: Setup and Programming Basics
+
+This module gets your computer ready and teaches the ideas every later lesson depends on. No previous knowledge is needed.
 
 | Lesson | Title | Notes |
 |---|---|---|
-| 1 | What Is Python? Install Python and VS Code | [Read](module-01-fundamentals/lesson-01-install-python/README.md) |
-| 2 | Your First Python Program and the Terminal | Coming soon |
-| 3 | Variables and Naming Rules | Coming soon |
-| 4 | Python Data Types | Coming soon |
-| 5 | User Input, Output, and f-Strings | Coming soon |
-| 6 | Arithmetic and Assignment Operators | Coming soon |
-| 7 | Comparison and Logical Operators | Coming soon |
-| 8 | Strings Part 1: Indexing and Slicing | Coming soon |
-| 9 | Strings Part 2: Methods | Coming soon |
+| 1 | What Is Programming? Programs and Algorithms | [Read](module-00-setup/lesson-01-what-is-programming/README.md) |
+| 2 | What Is Python? | [Read](module-00-setup/lesson-02-what-is-python/README.md) |
+| 3 | Compiled vs Interpreted Languages | [Read](module-00-setup/lesson-03-compiled-vs-interpreted/README.md) |
+| 4 | Install Python 3 and Check the Version | [Read](module-00-setup/lesson-04-install-python/README.md) |
+| 5 | Terminal Basics | [Read](module-00-setup/lesson-05-terminal-basics/README.md) |
+| 6 | Choose Your Editor | [Read](module-00-setup/lesson-06-choose-an-editor/README.md) |
+| 7 | Running Python: The Shell (REPL) and Scripts | [Read](module-00-setup/lesson-07-repl-and-scripts/README.md) |
+| 8 | Your First Program: Hello, World! | [Read](module-00-setup/lesson-08-first-program/README.md) |
+| 9 | Comments and Docstrings | [Read](module-00-setup/lesson-09-comments-and-docstrings/README.md) |
+| 10 | Indentation | [Read](module-00-setup/lesson-10-indentation/README.md) |
+| 11 | Modules, Packages, and Libraries | [Read](module-00-setup/lesson-11-modules-packages-libraries/README.md) |
+| 12 | Installing Packages with pip | [Read](module-00-setup/lesson-12-pip-and-packages/README.md) |
+
+**By the end of Module 0 you can:** install Python, run a script from the terminal, explain how Python runs your code, and use your first third-party package.
+
+## Module 1: Python Fundamentals
+
+| Lesson | Title | Notes |
+|---|---|---|
+| 1 | Variables and Naming Rules | Coming soon |
+| 2 | Python Data Types | Coming soon |
+| 3 | User Input, Output, and f-Strings | Coming soon |
+| 4 | Arithmetic and Assignment Operators | Coming soon |
+| 5 | Comparison and Logical Operators | Coming soon |
+| 6 | Strings Part 1: Indexing and Slicing | Coming soon |
+| 7 | Strings Part 2: Methods | Coming soon |
 
 More lessons are added every week. Star this repository to get notified.
 
-## The capstone project
+## Milestone project: rebuild bytecodeautomation.com
 
-The website [bytecodeautomation.com](https://bytecodeautomation.com) is currently built with full-stack Django. After the core modules, we rebuild it step by step as a **Django REST API** with a separate front end, covering models, authentication, endpoints, tests, documentation, and deployment.
+The website [bytecodeautomation.com](https://bytecodeautomation.com) is currently built with full-stack Django. After the backend step, we rebuild it step by step as a **Django REST API** with a separate front end, covering models, authentication, endpoints, tests, documentation, and deployment.
 
-This is a real project, not a toy app. Parts that are private (such as payment logic and production secrets) are not included. A cleaned-up, open-source version is what we build together.
+This is the first big project of the course, not the end of it. In the later steps, we build on it with advanced backend topics, DevOps, automation, data science, and AI.
 
-## Repository layout
-
-```
-python-from-zero/
-├── README.md
-├── templates/               lesson template and publishing checklist
-├── assets/                  roadmap graphic and diagrams
-└── module-01-fundamentals/
-    ├── README.md            module overview
-    ├── lesson-01-install-python/
-    │   ├── README.md        the lesson notes
-    │   ├── examples/        code from the lesson
-    │   ├── exercises/       starter files for you to complete
-    │   └── solutions/       check these after you try
-    └── pdf/                 PDF versions of the notes
-```
+It is a real project, not a toy app. Parts that are private (such as payment logic and production secrets) are not included. A cleaned-up, open-source version is what we build together.
 
 ## Getting help
 
