@@ -10,7 +10,7 @@
 
 | # | Lesson | Notes |
 |---|---|---|
-| 1 | Variables and Naming Rules | Coming soon |
+| 1 | Variables and Naming Rules | [Read](lesson-01-variables-and-naming/README.md) |
 | 2 | Python Data Types | Coming soon |
 | 3 | Input, Type Conversion, and f-Strings | Coming soon |
 | 4 | Arithmetic and Assignment Operators | Coming soon |
