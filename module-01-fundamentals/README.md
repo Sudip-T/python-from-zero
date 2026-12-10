@@ -12,7 +12,7 @@
 |---|---|---|
 | 1 | Variables and Naming Rules | [Read](lesson-01-variables-and-naming/README.md) |
 | 2 | Python Data Types | [Read](lesson-02-data-types/README.md) |
-| 3 | Input, Type Conversion, and f-Strings | Coming soon |
+| 3 | Input, Type Conversion, and f-Strings | [Read](lesson-03-input-and-fstrings/README.md) |
 | 4 | Arithmetic and Assignment Operators | Coming soon |
 | 5 | Comparison, Logical, and Membership Operators | Coming soon |
 | 6 | Strings Part 1: Indexing and Slicing | Coming soon |
