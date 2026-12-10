@@ -1,0 +1,5 @@
+# Example solution (your output will be different)
+print("Name: Sudip")
+print("City: Kathmandu")
+print("I am learning Python to build real projects.")
+print("9", "12", "2026", sep="-")
