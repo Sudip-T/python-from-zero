@@ -11,7 +11,7 @@
 | # | Lesson | Notes |
 |---|---|---|
 | 1 | Variables and Naming Rules | [Read](lesson-01-variables-and-naming/README.md) |
-| 2 | Python Data Types | Coming soon |
+| 2 | Python Data Types | [Read](lesson-02-data-types/README.md) |
 | 3 | Input, Type Conversion, and f-Strings | Coming soon |
 | 4 | Arithmetic and Assignment Operators | Coming soon |
 | 5 | Comparison, Logical, and Membership Operators | Coming soon |
