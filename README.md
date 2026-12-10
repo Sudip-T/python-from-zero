@@ -48,18 +48,18 @@ This module gets your computer ready and teaches the ideas every later lesson de
 
 | Lesson | Title | Notes |
 |---|---|---|
-| 1 | What Is Programming? Programs and Algorithms | [Read](module-00-setup/lesson-01-what-is-programming/README.md) |
-| 2 | What Is Python? | [Read](module-00-setup/lesson-02-what-is-python/README.md) |
-| 3 | Compiled vs Interpreted Languages | [Read](module-00-setup/lesson-03-compiled-vs-interpreted/README.md) |
-| 4 | Install Python 3 and Check the Version | [Read](module-00-setup/lesson-04-install-python/README.md) |
-| 5 | Terminal Basics | [Read](module-00-setup/lesson-05-terminal-basics/README.md) |
-| 6 | Choose Your Editor | [Read](module-00-setup/lesson-06-choose-an-editor/README.md) |
-| 7 | Running Python: The Shell (REPL) and Scripts | [Read](module-00-setup/lesson-07-repl-and-scripts/README.md) |
-| 8 | Your First Program: Hello, World! | [Read](module-00-setup/lesson-08-first-program/README.md) |
-| 9 | Comments and Docstrings | [Read](module-00-setup/lesson-09-comments-and-docstrings/README.md) |
-| 10 | Indentation | [Read](module-00-setup/lesson-10-indentation/README.md) |
-| 11 | Modules, Packages, and Libraries | [Read](module-00-setup/lesson-11-modules-packages-libraries/README.md) |
-| 12 | Installing Packages with pip | [Read](module-00-setup/lesson-12-pip-and-packages/README.md) |
+| 1 | What Is Programming? Programs and Algorithms | [Read](module-00-setup-and-basics/lesson-01-what-is-programming/README.md) |
+| 2 | What Is Python? | [Read](module-00-setup-and-basics/lesson-02-what-is-python/README.md) |
+| 3 | Compiled vs Interpreted Languages | [Read](module-00-setup-and-basics/lesson-03-compiled-vs-interpreted/README.md) |
+| 4 | Install Python 3 and Check the Version | [Read](module-00-setup-and-basics/lesson-04-install-python/README.md) |
+| 5 | Terminal Basics | [Read](module-00-setup-and-basics/lesson-05-terminal-basics/README.md) |
+| 6 | Choose Your Editor | [Read](module-00-setup-and-basics/lesson-06-choose-an-editor/README.md) |
+| 7 | Running Python: The Shell (REPL) and Scripts | [Read](module-00-setup-and-basics/lesson-07-repl-and-scripts/README.md) |
+| 8 | Your First Program: Hello, World! | [Read](module-00-setup-and-basics/lesson-08-first-program/README.md) |
+| 9 | Comments and Docstrings | [Read](module-00-setup-and-basics/lesson-09-comments-and-docstrings/README.md) |
+| 10 | Indentation | [Read](module-00-setup-and-basics/lesson-10-indentation/README.md) |
+| 11 | Modules, Packages, and Libraries | [Read](module-00-setup-and-basics/lesson-11-modules-packages-libraries/README.md) |
+| 12 | Installing Packages with pip | [Read](module-00-setup-and-basics/lesson-12-pip-and-packages/README.md) |
 
 **By the end of Module 0 you can:** install Python, run a script from the terminal, explain how Python runs your code, and use your first third-party package.
 
