@@ -14,7 +14,7 @@
 | 2 | Python Data Types | [Read](lesson-02-data-types/README.md) |
 | 3 | Input, Type Conversion, and f-Strings | [Read](lesson-03-input-and-fstrings/README.md) |
 | 4 | Arithmetic and Assignment Operators | [Read](lesson-04-arithmetic-operators/README.md) |
-| 5 | Comparison, Logical, and Membership Operators | Coming soon |
+| 5 | Comparison, Logical, and Membership Operators | [Read](lesson-05-comparison-and-logic/README.md) |
 | 6 | Strings Part 1: Indexing and Slicing | Coming soon |
 | 7 | Strings Part 2: Methods | Coming soon |
 | 8 | Conditional Statements: if, elif, else | Coming soon |
