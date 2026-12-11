@@ -70,7 +70,7 @@ This module gets your computer ready and teaches the ideas every later lesson de
 | 1 | Variables and Naming Rules | [Read](module-01-fundamentals/lesson-01-variables-and-naming/README.md) |
 | 2 | Python Data Types | [Read](module-01-fundamentals/lesson-02-data-types/README.md) |
 | 3 | User Input, Output, and f-Strings | [Read](module-01-fundamentals/lesson-03-input-and-fstrings/README.md) |
-| 4 | Arithmetic and Assignment Operators | Coming soon |
+| 4 | Arithmetic and Assignment Operators | [Read](module-01-fundamentals/lesson-04-arithmetic-operators/README.md) |
 | 5 | Comparison and Logical Operators | Coming soon |
 | 6 | Strings Part 1: Indexing and Slicing | Coming soon |
 | 7 | Strings Part 2: Methods | Coming soon |
