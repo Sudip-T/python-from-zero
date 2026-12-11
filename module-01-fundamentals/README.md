@@ -15,7 +15,7 @@
 | 3 | Input, Type Conversion, and f-Strings | [Read](lesson-03-input-and-fstrings/README.md) |
 | 4 | Arithmetic and Assignment Operators | [Read](lesson-04-arithmetic-operators/README.md) |
 | 5 | Comparison, Logical, and Membership Operators | [Read](lesson-05-comparison-and-logic/README.md) |
-| 6 | Strings Part 1: Indexing and Slicing | Coming soon |
+| 6 | Strings Part 1: Indexing and Slicing | [Read](lesson-06-string-indexing-slicing/README.md) |
 | 7 | Strings Part 2: Methods | Coming soon |
 | 8 | Conditional Statements: if, elif, else | Coming soon |
 | 9 | Ternary Expressions and match-case | Coming soon |
