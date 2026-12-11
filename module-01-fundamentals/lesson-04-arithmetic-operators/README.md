@@ -76,7 +76,7 @@ From highest to lowest: brackets, `**`, then `* / // %`, then `+ -`. Operators o
 
 ## 4. Assignment operators
 
-`x += 1` is shorthand for `x = x + 1`. You will use it constantly in loops.
+`x += 1` is shorthand for `x = x + 1`. You will use it constantly in loops. Note that x must already exist — `x += 1` reads the current value of x before adding to it, so if x has never been assigned you get a NameError.
 
 ```python
 score = 10
@@ -118,6 +118,7 @@ Totals, discounts, tax, splitting a bill, converting units, and working out time
 | Expecting `/` to give a whole number | You get a float (`5.0`) | Use `//` if you want the whole-number part |
 | Dividing by zero | `ZeroDivisionError: division by zero` | Check the divisor first (Lesson 8). Handling errors safely comes in Module 4. |
 | Forgetting brackets | A different answer than you meant | Add brackets to show the order |
+| Using `+=` on an undefined variable |	`NameError: name 'x' is not defined` | Assign `x` first (`x = 0`) before using `x += 1`|
 
 ## Exercises
 
